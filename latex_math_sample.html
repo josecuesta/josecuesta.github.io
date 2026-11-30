@@ -5,11 +5,9 @@
 <title>MathJax TeX Test Page</title>
 <script>
   window.MathJax = {
-    loader: { load: ['[tex]/autobold'] },
     tex: {
       inlineMath: [['\\(', '\\)']],
-      displayMath: [['$$', '$$'], ['\\[', '\\]']],
-      packages: { '[+]': ['autobold'] }
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
     }
   };
 </script>
@@ -20,8 +18,8 @@ When \(a \ne 0\), there are two solutions to \(ax^2 + bx + c = 0\) and they are
 $$x = {-b \pm \sqrt{b^2-4ac} \over 2a},$$
 or rather
 <b>
-$$x = {-b + \sqrt{b^2-4ac} \over 2a},\qquad
-x = \frac{2c}{-b +\sqrt{b^2-4ac}}.$$
+$$\boldsymbol{x = {-b + \sqrt{b^2-4ac} \over 2a}},\qquad
+\boldsymbol{x = \frac{2c}{-b +\sqrt{b^2-4ac}}}.$$
 </b>
 </body>
 </html>
