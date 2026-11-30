@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MathJax TeX Test Page</title>
+<script>
+  window.MathJax = {
+    loader: { load: ['[tex]/autobold'] },
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      packages: { '[+]': ['autobold'] }
+    }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<!-- Texto de intercambio. Escribir debajo -->
+A linear combination of functions \( w^{\alpha_i} \), where \( w \) is a nondimensionalised
+weight and \( \alpha_i \) is,
+say, a normal random variable with mean \( \mu \) and variance \( \sigma^2 \), is
+no longer scale invariant. The reason is that a simple calculation shows that the
+average of \( w^{\alpha} \) is
+\[
+\langle w^{\alpha}\rangle =
+w^{\mu}e^{(\sigma^2/2)(\ln w)^2}.
+\]
+Even if \( \sigma\ll 1 \), if \( w \) spans 10 orders of magnitude the deviation from
+the funcition \( w^{\mu} \) can be very large and should be noticeable in experimental
+data. Therefore, to all practical purposes \( \sigma=0 \) and the predation kernel of
+species \( i \) with \( w \) on species \( j \) with weigth \( w' \) has to be of the
+form
+\[
+W_{ij}(w,w')=(w')^{\alpha}S_{ij}(w/w')
+\]
+with a unique \( \alpha \) for all species.
+</body>
+</html>
